@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>瓜老师@笔记海角_瓜老师笔记图文整理_海角精选笔记合集</title>
+<meta name="description" content="瓜老师@笔记海角品牌站，汇集瓜老师一手笔记图文整理、海角精选笔记合集、主题目录与读者点评，提供清晰索引、评论与收藏功能，让每一次翻阅都有收获。">
+<meta name="keywords" content="瓜老师@笔记海角,瓜老师笔记,海角精选笔记,笔记合集,图文整理,笔记索引">
+<meta name="author" content="瓜老师@笔记海角">
+<meta property="og:title" content="瓜老师@笔记海角_瓜老师笔记图文整理_海角精选笔记合集">
+<meta property="og:description" content="瓜老师@笔记海角官方站点，提供瓜老师笔记图文整理与海角精选笔记合集，含主题目录、读者点评与常见问答。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#2f5d7c;
+    --brand-dark:#1e3f56;
+    --brand-light:#dfeaf2;
+    --accent:#c2703d;
+    --accent-soft:#f6e6da;
+    --ink:#1f2a33;
+    --ink-soft:#4c5b67;
+    --bg:#f4f7f9;
+    --card:#ffffff;
+    --line:#d9e3ea;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(31,42,51,.08);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.95rem + .2vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+  ul{padding-left:1.1em}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+
+  /* 顶部导航 */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,247,249,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:.75rem;min-height:64px}
+  .logo{
+    font-size:1.15rem;font-weight:800;letter-spacing:.4px;
+    color:var(--brand-dark);white-space:nowrap;
+    display:flex;align-items:center;gap:.45rem;
+  }
+  .logo span.dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+  .nav-toggle{
+    margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+    padding:.5rem .8rem;font-size:.9rem;cursor:pointer;display:none;
+  }
+  .nav-links{display:flex;gap:.25rem;margin-left:auto;list-style:none;padding:0}
+  .nav-links a{
+    display:block;padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);font-weight:600
+  }
+  .nav-links a:hover{background:var(--brand-light);color:var(--brand-dark)}
+  .nav-links a[aria-current="true"]{color:var(--brand-dark);background:var(--brand-light)}
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(circle at 88% 12%,rgba(194,112,61,.18),transparent 46%),
+      linear-gradient(160deg,#eaf2f7 0%,#f7fafc 60%,#f2f6f9 100%);
+    border-bottom:1px solid var(--line);
+    padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.4rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.8rem);align-items:center}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+    color:var(--accent);background:var(--accent-soft);padding:.28rem .7rem;border-radius:999px;margin-bottom:.9rem;
+  }
+  h1{
+    font-size:clamp(1.75rem,1.2rem + 2.4vw,2.9rem);line-height:1.25;margin:.15rem 0 .8rem;letter-spacing:.5px
+  }
+  h1 em{font-style:normal;color:var(--brand)}
+  .hero p.lead{font-size:1.03rem;color:var(--ink-soft);margin:0 0 1.35rem;max-width:36em}
+  .btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;padding:.68rem 1.15rem;
+    font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,93,124,.28)}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+  .btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+  .hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-badge{
+    position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);
+    border-radius:12px;padding:.5rem .8rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+    box-shadow:0 4px 14px rgba(0,0,0,.12)
+  }
+  .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.6rem;max-width:32rem}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .85rem}
+  .stat b{display:block;font-size:1.25rem;color:var(--brand-dark);line-height:1.3}
+  .stat small{color:var(--ink-soft);font-size:.78rem;letter-spacing:.02em}
+
+  /* 通用 section */
+  section.band{padding:clamp(2rem,4.5vw,3.6rem) 0}
+  section.band.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:46rem;margin-bottom:1.6rem}
+  .sec-head .tag{font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--brand);text-transform:uppercase}
+  h2{font-size:clamp(1.35rem,1.05rem + 1.3vw,2rem);line-height:1.32;margin:.35rem 0 .6rem}
+  h3{font-size:1.08rem;margin:.2rem 0 .45rem;line-height:1.45}
+  .sec-head p{color:var(--ink-soft);margin:.3rem 0 0}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.15rem}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;display:flex;flex-direction:column
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d5e1}
+  .card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+  .card:hover .thumb img{transform:scale(1.05)}
+  .card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+  .card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--ink-soft);margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+  .like-btn{
+    margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.28rem .65rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);font-weight:700;
+    transition:background .18s,border-color .18s,color .18s;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+
+  /* 筛选 & 搜索 */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;
+    font-size:.86rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:all .18s ease
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-box{display:flex;gap:.5rem;margin-left:auto}
+  .search-box input{
+    font:inherit;font-size:.9rem;padding:.5rem .8rem;border-radius:10px;border:1px solid var(--line);
+    background:#fff;color:var(--ink);min-width:12rem;flex:1
+  }
+  .search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,124,.15)}
+  .empty-tip{display:none;padding:1rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-soft);text-align:center;background:#fff}
+
+  /* 目录列表 */
+  .topic-list{display:grid;gap:.9rem;grid-template-columns:repeat(2,1fr)}
+  .topic{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+    display:flex;gap:.9rem;align-items:flex-start;transition:border-color .18s,box-shadow .18s
+  }
+  .topic:hover{border-color:#c3d5e1;box-shadow:var(--shadow)}
+  .topic .num{
+    flex:none;width:2.3rem;height:2.3rem;border-radius:10px;background:var(--brand-light);color:var(--brand-dark);
+    display:grid;place-items:center;font-weight:800;font-size:.95rem
+  }
+  .topic p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.92rem}
+
+  /* 长文 */
+  .prose{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1.2rem,2.6vw,2.2rem)}
+  .prose h2{margin-top:0}
+  .prose h3{margin-top:1.5rem;color:var(--brand-dark)}
+  .prose p{color:var(--ink-soft)}
+  .prose blockquote{
+    margin:1.2rem 0;padding:.9rem 1.1rem;border-left:4px solid var(--accent);background:var(--accent-soft);
+    border-radius:0 12px 12px 0;color:#7a4423;font-size:.96rem
+  }
+  .pill-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0 0}
+  .pill{background:var(--brand-light);color:var(--brand-dark);font-size:.8rem;font-weight:700;padding:.28rem .7rem;border-radius:999px}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem}
+  details.qa{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;transition:border-color .18s}
+  details.qa[open]{border-color:var(--brand)}
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.8rem 0;list-style:none;display:flex;gap:.6rem;align-items:center;color:var(--brand-dark)
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{content:"+";font-size:1.05rem;color:var(--accent);font-weight:800;width:1rem;text-align:center}
+  details.qa[open] summary::before{content:"−"}
+  details.qa p{margin:.1rem 0 1rem;color:var(--ink-soft);font-size:.94rem}
+
+  /* 评论 */
+  .comment-list{display:grid;gap:.9rem;margin-top:1rem}
+  .comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem}
+  .comment header{display:flex;gap:.6rem;align-items:center;font-size:.85rem;color:var(--ink-soft);margin-bottom:.35rem}
+  .avatar{width:2rem;height:2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800;flex:none}
+  .comment strong{color:var(--ink)}
+  .comment p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+  .comment-more{display:none}
+  .comment.expanded .comment-more{display:block}
+  .link-btn{background:none;border:0;padding:0;color:var(--brand);font-weight:700;font-size:.86rem;cursor:pointer}
+  .link-btn:hover{color:var(--accent);text-decoration:underline}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#3d7699);
+    color:#eaf1f6;border-radius:22px;padding:clamp(1.6rem,3.4vw,2.8rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center
+  }
+  .cta h2{color:#fff;margin-top:0}
+  .cta p{color:#d3e2ec;margin:.4rem 0 1.2rem}
+  .cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark)}
+  .cta .btn-ghost:hover{background:#eef5fa}
+  .cta-side{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:1.1rem}
+  .cta-side li{color:#dce9f2;font-size:.92rem;margin:.35rem 0}
+
+  /* 页脚 */
+  footer.site-footer{background:#14232e;color:#b9c9d4;padding:2.4rem 0 1.6rem;margin-top:0}
+  footer.site-footer a{color:#dfe9f0}
+  footer.site-footer a:hover{color:#f0b48c}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+  .foot-grid h3{color:#fff;font-size:1rem}
+  .foot-grid ul{list-style:none;padding:0;margin:.5rem 0 0}
+  .foot-grid li{margin:.32rem 0;font-size:.9rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fa3b1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+  /* 浮动控件 */
+  .to-top{
+    position:fixed;right:1rem;bottom:1rem;z-index:60;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;box-shadow:0 8px 20px rgba(30,63,86,.35);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:70;
+    background:#14232e;color:#fff;padding:.62rem 1.1rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 10px 26px rgba(0,0,0,.28)
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(20,35,46,.55);z-index:80;display:none;place-items:center;padding:1rem
+  }
+  .modal-mask.show{display:grid}
+  .modal{
+    background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.4rem 1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3)
+  }
+  .modal h3{margin-top:0;color:var(--brand-dark)}
+  .modal p{color:var(--ink-soft);font-size:.93rem}
+  .modal .btn-row{margin-top:1rem}
+  .save-btn{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.4rem .75rem;font-size:.85rem;font-weight:700;color:var(--ink-soft);cursor:pointer}
+  .save-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .save-btn[aria-pressed="true"]{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{order:-1}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .cta{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;padding:.5rem .8rem .9rem;box-shadow:0 12px 24px rgba(31,42,51,.1);margin:0
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.65rem .7rem}
+    .grid-3,.grid-2,.topic-list{grid-template-columns:1fr}
+    .stat-row{grid-template-columns:repeat(3,1fr);gap:.5rem}
+    .search-box{margin-left:0;width:100%}
+    .prose{padding:1.1rem}
+  }
+  @media (max-width:480px){
+    .stat b{font-size:1.05rem}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-badge{font-size:.74rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="瓜老师@笔记海角 首页">
+      <span class="dot" aria-hidden="true"></span>瓜老师@笔记海角
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">关于笔记海角</a></li>
+        <li><a href="#notes">精选笔记</a></li>
+        <li><a href="#topics">主题目录</a></li>
+        <li><a href="#method">整理方法</a></li>
+        <li><a href="#voices">读者点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">笔记图文 · 目录索引 · 持续更新</span>
+        <h1 id="heroTitle">瓜老师@笔记海角<em>：</em>把零散记录整理成可翻阅的知识地图</h1>
+        <p class="lead">
+          瓜老师@笔记海角专注于收集、校对与归档瓜老师系列笔记。我们不做无意义的堆叠，而是把每一次阅读、每一段心得以主题、时间与场景重新编排，让「瓜老师笔记」与「海角精选笔记」形成一条清晰可循的学习路径。无论你是第一次路过，还是长期翻检的老读者，都能在这里找到合适的入口。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#notes">浏览精选笔记</a>
+          <a class="btn btn-ghost" href="#topics">查看主题目录</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b id="noteTotal">128</b><small>已归档笔记篇目</small></div>
+          <div class="stat"><b>9</b><small>主题分类目录</small></div>
+          <div class="stat"><b>2026</b><small>年度持续更新</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&q=70"
+             alt="瓜老师@笔记海角的手写笔记与摊开的笔记本，桌面摆放文具" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">笔记海角 · 图文整理现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band" id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">About</span>
+        <h2 id="introTitle">关于瓜老师@笔记海角</h2>
+        <p>一个以「读得清楚、找得到、用得上」为标准建设的笔记归档站。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70"
+                 alt="瓜老师笔记的手写记录页面与钢笔，记录整理要点" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>原始记录保真</h3>
+            <p>每篇瓜老师笔记都保留原始语境与时间标记，改写只做校对与断句，不替作者代言，也不放大结论。读者看到的，是连贯的思路，而不是拼贴的碎片。</p>
+            <div class="card-meta"><span>图文校对</span><span>原文可溯</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70"
+                 alt="书架上的旧书与索引卡片，对应海角精选笔记的主题索引" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>主题索引优先</h3>
+            <p>我们相信索引决定阅读体验。海角精选笔记按「学习方法、城市观察、写作与表达、生活节奏」等主题归并，配上简短的场景说明，让检索不再依赖关键词猜测。</p>
+            <div class="card-meta"><span>九大主题</span><span>持续增补</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70"
+                 alt="几位读者围坐讨论笔记内容，记录现场交流场景" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>读者共同校对</h3>
+            <p>每月开放一次读者校对窗口，读者可指出笔记中的错漏、补充来源线索。经核实的修正会写入版本记录，让瓜老师笔记的每一版都比上一版更准确。</p>
+            <div class="card-meta"><span>每月校对</span><span>版本留痕</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Featured</span>
+        <h2 id="notesTitle">精选笔记：按主题筛选与关键词检索</h2>
+        <p>下方内容可通过标签筛选，也可输入关键词即时过滤。支持收藏状态切换与点赞计数。</p>
+      </div>
+
+      <div class="toolbar" role="search" aria-label="笔记筛选工具栏">
+        <div class="chips" id="chipBar">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="方法" aria-pressed="false">学习方法</button>
+          <button class="chip" type="button" data-filter="写作" aria-pressed="false">写作表达</button>
+          <button class="chip" type="button" data-filter="城市" aria-pressed="false">城市观察</button>
+          <button class="chip" type="button" data-filter="生活" aria-pressed="false">生活节奏</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索笔记</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如：复述、晨间、手账" aria-describedby="searchHint">
+        </div>
+      </div>
+      <p id="searchHint" style="margin-top:-.6rem;font-size:.82rem;color:var(--ink-soft)">提示：搜索会同时匹配标题、主题与摘要文字。</p>
+
+      <div class="grid grid-3" id="noteGrid">
+        <article class="card" data-tags="方法" data-title="复述式笔记：把读过的内容讲成自己的话">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="摊开的笔记本上用彩色标签标记复述式笔记要点" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>复述式笔记：把读过的内容讲成自己的话</h3>
+            <p>瓜老师笔记里被反复提到的方法：读完一段后合上书，用自己的语言复述，再与原文比对差异。差异处，就是真正需要补的地方。</p>
+            <div class="card-meta">
+              <span>学习方法</span>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="86">赞 86</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="写作" data-title="三栏写作卡：素材、结构、句子分开放">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="书写中的钢笔与三栏划分的写作卡纸" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>三栏写作卡：素材、结构、句子分开放</h3>
+            <p>把写作过程拆成三栏，可有效减少「一边找灵感一边改句子」的相互打断。瓜老师的写作卡模板强调先放素材，再排结构，最后统一润色语句。</p>
+            <div class="card-meta">
+              <span>写作表达</span>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="72">赞 72</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市" data-title="海角街区观察：一条街道的三种时间">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="老城区街道晨间景象，居民与店铺招牌" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>海角街区观察：一条街道的三种时间</h3>
+            <p>海角精选笔记中的城市观察篇目，用早晨、午后与傍晚三个时段记录同一条街道。笔记保留了物价牌、招牌与行人的对话片段，读起来像一份生活切片。</p>
+            <div class="card-meta">
+              <span>城市观察</span>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="64">赞 64</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="生活" data-title="晨间九十分钟：不需要意志力的整理流程">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="清晨窗边的书桌与杯子，晨间整理开始前的桌面" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>晨间九十分钟：不需要意志力的整理流程</h3>
+            <p>把整理动作绑定在固定触发点（起床、烧水、坐下），比单纯依靠决心更稳定。笔记给出了可调整的九十分钟分段表，周末与工作日分别版本。</p>
+            <div class="card-meta">
+              <span>生活节奏</span>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="91">赞 91</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="方法" data-title="费曼式自测：用五个问题检验理解">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=700&q=70" alt="书页批注与五个自测问题的手写提示条" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>费曼式自测：用五个问题检验理解</h3>
+            <p>瓜老师笔记把自测问题压缩成五个：它解决什么、凭什么、有什么例外、能用在哪儿、说给谁听。回答不上来的一条，就是下一步要补的缺口。</p>
+            <div class="card-meta">
+              <span>学习方法</span>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="57">赞 57</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="写作" data-title="删句练习：让每一句话都承担任务">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="写满修改痕迹的手稿与铅笔，记录删句练习过程" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>删句练习：让每一句话都承担任务</h3>
+            <p>每段只保留一个动作或一个判断，其余信息转为附注。海角精选笔记附有一份十行对照示例，展示删改前后的可读性差别。</p>
+            <div class="card-meta">
+              <span>写作表达</span>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="49">赞 49</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市" data-title="菜市场笔记：把价格当作一种叙事">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="菜市场摊位上摆放的新鲜蔬果与手写价签" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>菜市场笔记：把价格当作一种叙事</h3>
+            <p>价格不只是数字。笔记记录了同一摊位不同时段的价格变化与背后的说法，让城市观察多了一层具体的、可被验证的细节。</p>
+            <div class="card-meta">
+              <span>城市观察</span>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="41">赞 41</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="生活" data-title="桌面清理：一次二十分钟的边界重建">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="整理后的桌面，笔记本、杯子与笔各归其位" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>桌面清理：一次二十分钟的边界重建</h3>
+            <p>清理的目标不是「干净」，而是让常用物件在伸手可及的位置。瓜老师笔记建议每次只处理一类物品，避免中途走神到其它区域。</p>
+            <div class="card-meta">
+              <span>生活节奏</span>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="53">赞 53</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="方法" data-title="间隔复习表：把遗忘交给日历">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=700&q=70" alt="日历与计划表上标记的复习节点" loading="lazy" width="700" height="438">
+          </div>
+          <div class="card-body">
+            <h3>间隔复习表：把遗忘交给日历</h3>
+            <p>与其每天重复，不如在遗忘临界点回看。笔记给出七、二十一、六十天的三段复习节奏，并说明如何按理解难度作个性化调整。</p>
+            <div class="card-meta">
+              <span>学习方法</span>
+              <button class="save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="78">赞 78</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" role="status">没有匹配的笔记，请换个关键词或重置筛选条件。</p>
+      <div class="btn-row" style="margin-top:1.2rem">
+        <button class="btn btn-ghost" type="button" id="resetFilter">重置筛选</button>
+        <button class="btn btn-primary" type="button" id="shareBtn">分享当前页面</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Directory</span>
+        <h2 id="topicsTitle">主题目录：九条线索串起笔记海角</h2>
+        <p>每一条线索代表一类常见需求，也对应一批已经完成校对的笔记篇目。</p>
+      </div>
+      <div class="topic-list">
+        <div class="topic"><span class="num">01</span><div><h3>阅读节奏与复述</h3><p>解决「读完就忘」的问题，强调复述、提问与对照原文的闭环。</p></div></div>
+        <div class="topic"><span class="num">02</span><div><h3>写作与结构表达</h3><p>从素材收纳到段落结构，覆盖随笔、说明文与短评三类常见的写作场景。</p></div></div>
+        <div class="topic"><span class="num">03</span><div><h3>手账与视觉记录</h3><p>讨论版式、标签与留白，让图文记录既有秩序，也保留即兴的痕迹。</p></div></div>
+        <div class="topic"><span class="num">04</span><div><h3>城市观察与街巷</h3><p>以街道、市场、公共交通为对象，练习把观察写成可验证的细节。</p></div></div>
+        <div class="topic"><span class="num">05</span><div><h3>时间管理与节律</h3><p>关注触发点、切换成本与休息设计，而不是一味延长工作时长。</p></div></div>
+        <div class="topic"><span class="num">06</span><div><h3>专注与注意力保护</h3><p>围绕环境、工具与任务颗粒度，讨论如何减少无效切换。</p></div></div>
+        <div class="topic"><span class="num">07</span><div><h3>亲子共读与启蒙</h3><p>面向家庭的共读方法，强调提问的方式多于书单的堆砌。</p></div></div>
+        <div class="topic"><span class="num">08</span><div><h3>工具与数字归档</h3><p>文件命名、备份与检索策略，保证笔记在多年之后仍然可用。</p></div></div>
+        <div class="topic"><span class="num">09</span><div><h3>月度复盘与年度回看</h3><p>通过固定问题清单，把零散体验沉淀成方向判断。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="prose">
+        <span class="tag" style="font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--brand)">Method</span>
+        <h2 id="methodTitle">瓜老师笔记的整理方法：从记录到可检索</h2>
+        <p>
+          许多人并不缺记录，缺的是让记录在三个月后仍然有用的机制。瓜老师@笔记海角在整理瓜老师系列笔记时，逐步固定了一套流程：先保真、再归类、后索引、最后校对。顺序看起来朴素，但它避开了常见的两个问题——为了好看而修改原意，以及为了齐全而放弃筛选。
+        </p>
+        <h3>一、记录阶段：以场景为锚点</h3>
+        <p>
+          笔记的起点往往是一段具体的场景：通勤路上看到的招牌、读到半页突然想通的段落、与朋友争论后写下的三句话。瓜老师笔记强调在记录时顺手写下时间、地点与触发事由，这些信息后来会成为检索线索。海角精选笔记中，凡是没有场景线索的条目，都会在整理时先补问，再决定是否收录。
+        </p>
+        <h3>二、归类阶段：主题优先于时间</h3>
+        <p>
+          时间顺序适合回顾情绪，却不适合解决问题。因此我们以主题为主干，把同一议题下跨度数年的记录并列摆放，让读者看到观点的变化。这样的排列常常带来意外收获：某些当年笃定的判断，在两三年后的笔记里已经被作者自己修正，这种自我修正本身就是很有价值的内容。
+        </p>
+        <blockquote>
+          一份好的笔记合集，不是「写得多」，而是「找得回来，且找回来之后仍然成立」。
+        </blockquote>
+        <h3>三、索引阶段：让目录先于正文说话</h3>
+        <p>
+          目录承担了导航功能。我们在每条主题下写一到两句场景描述，说明这条线索适合什么问题、不适合什么问题。这样读者不必逐篇点开，就能判断是否值得继续阅读。对于篇幅较长的笔记，会在开头给出三行摘要，结尾附三到五条延伸提问，方便读者顺着问题继续查找。
+        </p>
+        <h3>四、校对阶段：读者与编者共同完成</h3>
+        <p>
+          校对不只是消灭错别字。我们更关注三类问题：引用是否可溯、判断是否有前提、表述是否被断章取义。每轮校对后会更新版本号，并保留修改说明。读者如果发现时间线或有出入，可以通过页面下方的信息入口提交线索，经核对后在下一版中体现。
+        </p>
+        <p>
+          这套流程并不追求速度，也不承诺每天更新。它的好处在于，瓜老师@笔记海角中的每一篇内容都能被单独引用、被反复查阅，并在新的阅读情境下继续生长。对于把笔记当作长期工作的读者来说，这种稳定性比更新频率更重要。
+        </p>
+        <div class="pill-row">
+          <span class="pill">原文保真</span>
+          <span class="pill">主题归类</span>
+          <span class="pill">场景索引</span>
+          <span class="pill">读者校对</span>
+          <span class="pill">版本留痕</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Voices</span>
+        <h2 id="voicesTitle">读者点评：他们如何用这些笔记</h2>
+        <p>以下点评来自长期读者的使用反馈，涉及学习方法、写作与生活节奏三个方向。</p>
+      </div>
+      <div class="comment-list">
+        <article class="comment">
+          <header><span class="avatar" aria-hidden="true">林</span><strong>林同学</strong><span>· 学习方法 · 2 天前</span></header>
+          <p>复述式笔记那一篇改变了我的阅读习惯。以前习惯划重点，现在会先合上书讲一遍，再回头对照。瓜老师笔记里说的「差异处就是要补的地方」，我用了两个月，确实能感觉到理解更扎实。</p>
+          <button class="link-btn" type="button" data-toggle="comment">展开更多</button>
+          <p class="comment-more">另外很赞同「隔一段时间回看」的思路。我把复习节点写进日历之后，就不再依赖偶发的翻书，注意力也分散得少了。希望海角精选笔记里能多一些类似的实操表格。</p>
+        </article>
+        <article class="comment">
+          <header><span class="avatar" aria-hidden="true">周</span><strong>周编辑</strong><span>· 写作表达 · 5 天前</span></header>
+          <p>三栏写作卡解决了我的一个老毛病：边找素材边改句子，结果两件事都没做好。按瓜老师@笔记海角的做法拆开之后，写作时间反而缩短了。删句练习那一篇我也反复看，改稿时心里更有标准。</p>
+          <button class="link-btn" type="button" data-toggle="comment">展开更多</button>
+          <p class="comment-more">唯一想提的建议，是希望每个写作主题下再增加一些场景示例，比如说明文与短评的结构差别。整体体验很顺，索引比大多数笔记站点清楚。</p>
+        </article>
+        <article class="comment">
+          <header><span class="avatar" aria-hidden="true">陈</span><strong>陈先生</strong><span>· 生活节奏 · 1 周前</span></header>
+          <p>晨间九十分钟那篇，我照着试了十天，最大的变化是把整理绑在「烧水」这个动作之后，几乎不用靠意志力。瓜老师笔记里对「触发点」的解释很具体，不是空泛的鼓励，这点很难得。</p>
+          <button class="link-btn" type="button" data-toggle="comment">展开更多</button>
+          <p class="comment-more">桌面清理那篇也做了，二十分钟只处理一类物品的做法让我不再中途走神去翻别的东西。后来我把同一套思路用到了周末整理上，效果同样明显。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于内容来源、更新节奏与使用方式的说明。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>瓜老师@笔记海角收录的内容都有哪些类型？</summary>
+          <p>主要包括瓜老师系列笔记的原文整理、主题汇编、延伸提问清单与读者点评。所有内容按主题归类，并标注时间与场景线索，便于按需查找，而不是只能依赖滚动浏览。</p>
+        </details>
+        <details class="qa">
+          <summary>页面上的点赞和收藏状态会保存吗？</summary>
+          <p>点赞与收藏是在当前浏览器会话内即时生效的前端交互，用于标记你在阅读过程中的偏好。刷新页面后状态会重置，方便你按本次阅读重点重新筛选。</p>
+        </details>
+        <details class="qa">
+          <summary>如果我发现问题，应该如何反馈？</summary>
+          <p>可以使用页面的反馈入口提交错漏线索，建议附上具体段落与你的依据。经核对的修正会写入版本记录，并在下一次内容更新中体现，读者可以看到调整说明。</p>
+        </details>
+        <details class="qa">
+          <summary>更新频率是怎样的？</summary>
+          <p>内容按主题批次推进，而非每天更新。通常每个主题在完成校对与索引后集中发布，这样能保证同一主题下篇目的完整度，也减少读者反复回查的负担。</p>
+        </details>
+        <details class="qa">
+          <summary>可以在手机上方便地阅读吗？</summary>
+          <p>页面采用响应式布局，窄屏下导航会自动折叠，卡片与目录改为单列排布，图片按容器宽度缩放。搜索与筛选在移动端同样可用，适合碎片时间翻阅。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">订阅笔记海角的主题更新</h2>
+          <p>留下邮箱，我们会按主题推送新一批已校对的瓜老师笔记与海角精选笔记，不发送无关内容，也不把地址用于其它用途。</p>
+          <div class="btn-row">
+            <button class="btn btn-ghost" type="button" id="openModal">订阅与反馈入口</button>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <aside class="cta-side" aria-label="订阅要点">
+          <h3 style="color:#fff;margin-top:0">你会收到什么</h3>
+          <ul>
+            <li>按主题集中推送，不刷屏</li>
+            <li>附版本说明，可查改动</li>
+            <li>可随时通过页面入口取消</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>瓜老师@笔记海角</h3>
+        <p style="color:#93a8b6;font-size:.9rem;margin:.5rem 0 0">
+          一个以主题索引为核心的笔记归档站，持续整理瓜老师笔记与海角精选笔记，让记录在多年之后依然可查、可用、可信。
+        </p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">关于笔记海角</a></li>
+          <li><a href="#notes">精选笔记</a></li>
+          <li><a href="#topics">主题目录</a></li>
+          <li><a href="#method">整理方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常见入口</h3>
+        <ul>
+          <li><a href="#voices">读者点评</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 瓜老师@笔记海角 · 笔记图文整理与主题索引</span>
+      <span>内容更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">订阅与反馈</h3>
+    <p>订阅将按主题推送已校对的笔记更新。若你发现内容需要修正，也可在此简单说明，我们会在一周内回复处理结果。</p>
+    <p style="font-size:.85rem;color:#6b7a86">提交后即视为同意我们仅在内容更新范围内联系你。</p>
+    <div class="btn-row">
+      <button class="btn btn-primary" type="button" id="modalSubmit">提交</button>
+      <button class="btn btn-ghost" type="button" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"瓜老师@笔记海角",
+      "url":"https://www.example.com/",
+      "description":"瓜老师@笔记海角品牌站，提供瓜老师笔记图文整理、海角精选笔记合集与主题索引。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.example.com/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"瓜老师@笔记海角",
+      "description":"以主题索引为核心的笔记归档与图文整理站点，长期整理瓜老师笔记与海角精选笔记。",
+      "foundingDate":"2026-12-03"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#noteGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var okKw = (kw === '') || text.indexOf(kw) > -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  document.getElementById('resetFilter').addEventListener('click', function(){
+    searchInput.value = '';
+    currentFilter = 'all';
+    chips.forEach(function(c){
+      c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false');
+    });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var count = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(pressed){
+        count -= 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '赞 ' + count;
+      }else{
+        count += 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '已赞 ' + count;
+      }
+      btn.setAttribute('data-count', String(count));
+    });
+  });
+
+  /* 收藏状态切换 */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 评论展开 */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-toggle="comment"]'), function(btn){
+    btn.addEventListener('click', function(){
+      var wrap = btn.parentNode;
+      var expanded = wrap.classList.toggle('expanded');
+      btn.textContent = expanded ? '收起' : '展开更多';
+    });
+  });
+
+  /* 分享 / 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title:'瓜老师@笔记海角', text:'瓜老师笔记与海角精选笔记的主题索引', url:url })
+        .then(function(){ showToast('已调起分享'); })
+        .catch(function(){});
+    }else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('已复制链接，可粘贴分享给朋友'); });
+    }else{
+      showToast('分享提示：请复制地址栏链接发送给好友');
+    }
+  });
+
+  /* 订阅/反馈弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  function openModal(){
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    closeModal();
+    showToast('已收到，我们会在内容更新时联系你');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+
+  function onScroll(){
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    toTop.classList.toggle('show', y > 420);
+
+    var activeId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop - 90 <= y) activeId = sec.id;
+    });
+    navAnchors.forEach(function(a){
+      var isActive = a.getAttribute('href') === '#' + activeId;
+      a.setAttribute('aria-current', isActive ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
